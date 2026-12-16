@@ -11,7 +11,7 @@
     <groupId>edu.uoc.epcsd</groupId>
     <artifactId>rent</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>course</name>
+    <name>rent</name>
     <description>Rent Autumn Boot stub for EPCSD</description>
     <properties>
         <java.version>17</java.version>

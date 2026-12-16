@@ -128,7 +128,7 @@ public class RentServiceImpl implements RentService {
 
 	@Override
 	public Optional<Rent> findRentById(Long rentId) {
-    	return Optional.of(rentRepository.getRent(rentId).orElseThrow(() -> new IllegalArgumentException("The "+rentId+"th course does not exist!")));
+    	return Optional.of(rentRepository.getRent(rentId).orElseThrow(() -> new IllegalArgumentException("The "+rentId+"th rent does not exist!")));
 	}
 
 	@Override

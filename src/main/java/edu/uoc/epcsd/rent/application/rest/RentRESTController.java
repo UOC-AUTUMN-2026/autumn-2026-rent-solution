@@ -112,7 +112,7 @@ public class RentRESTController {
 	@GetMapping("/")
     @ResponseStatus(HttpStatus.OK)
     public List<Rent> findAllRents() {
-        log.trace("findCourses");
+        log.trace("findRents");
 
         return rentService.findAllRents();
     }
